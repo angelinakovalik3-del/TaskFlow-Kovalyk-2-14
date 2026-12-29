@@ -1,0 +1,2 @@
+-- Migration number: 0002 	 2026-12-11T16:04:20.867Z
+ALTER TABLE tasks ADD COLUMN dueDate TEXT;
